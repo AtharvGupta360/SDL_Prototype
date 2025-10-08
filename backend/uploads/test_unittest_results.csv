@@ -1,0 +1,7 @@
+Test Name,Status,Duration,Error Message
+test_basic_addition,PASS,0.001,
+test_basic_subtraction,PASS,0.002,
+test_division_by_zero,FAIL,0.003,ZeroDivisionError: division by zero
+test_multiplication,PASS,0.001,
+test_negative_numbers,FAIL,0.004,AssertionError: Expected -10 but got 10
+test_edge_cases,PASS,0.005,

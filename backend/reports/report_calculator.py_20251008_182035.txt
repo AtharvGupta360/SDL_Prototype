@@ -1,0 +1,38 @@
+
+AI-ASSISTED FAULT LOCALIZATION REPORT
+=====================================
+
+File: calculator.py
+Analysis Date: 2025-10-08T18:19:51.492008
+Total Lines: 5
+Total Faults Detected: 5
+
+SUMMARY
+-------
+High Severity Faults: 3
+Medium Severity Faults: 1
+Low Severity Faults: 1
+Average Confidence: 0.82
+
+DETAILED FAULT LIST
+-------------------
+
+Line 4: Boundary Error (High)
+Confidence: 0.93
+Description: Potential fault detected on line 4
+
+Line 3: Boundary Error (Low)
+Confidence: 0.87
+Description: Potential fault detected on line 3
+
+Line 2: Resource Leak (High)
+Confidence: 0.86
+Description: Potential fault detected on line 2
+
+Line 1: Type Mismatch (Medium)
+Confidence: 0.75
+Description: Potential fault detected on line 1
+
+Line 5: Type Mismatch (High)
+Confidence: 0.7
+Description: Potential fault detected on line 5

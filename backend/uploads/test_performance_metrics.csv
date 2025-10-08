@@ -1,0 +1,6 @@
+Function,Execution_Time_ms,Memory_Usage_MB,CPU_Usage_Percent
+calculate_sum,12.5,2.1,15.3
+process_array,45.2,8.7,32.1
+validate_input,3.1,0.5,5.2
+generate_report,156.8,25.4,45.7
+cleanup_resources,8.9,1.2,8.1
